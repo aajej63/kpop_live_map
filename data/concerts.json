@@ -1,273 +1,12 @@
 {
-  "updated_at": "2026-11-02T10:14:44Z",
+  "updated_at": "2026-11-09T10:34:32Z",
   "source_counts": {
     "curated": 45,
     "bandsintown": 0,
-    "ticketmaster": 72
+    "ticketmaster": 69
   },
-  "count": 80,
+  "count": 75,
   "concerts": [
-    {
-      "id": "ten-atlanta-2026-11-03-buckhead-theatre-20ef22",
-      "artist": "TEN",
-      "tour": "TEN - US Showcase Tour",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "time": "20:00:00",
-      "venue": "Buckhead Theatre",
-      "city": "Atlanta",
-      "country": "USA",
-      "region": "USA",
-      "lat": 33.8402272,
-      "lng": -84.3795437,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/ten-us-showcase-tour-atlanta-georgia-11-03-2026/event/0E00651301874E3F"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/ten-us-showcase-tour-atlanta-georgia-11-03-2026/event/0E00651301874E3F",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "xg-oakland-2026-11-03-oakland-arena-ef6395",
-      "artist": "XG",
-      "tour": "XG",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "time": "20:00:00",
-      "venue": "Oakland Arena",
-      "city": "Oakland",
-      "country": "USA",
-      "region": "USA",
-      "lat": 37.737099,
-      "lng": -122.206497,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70wFs"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70wFs",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "boynextdoor-chicago-2026-11-04-the-salt-shed-indoors-shed-f83f49",
-      "artist": "BOYNEXTDOOR",
-      "tour": "BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' IN NORTH AMERICA",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-04",
-      "endDate": "2026-11-04",
-      "time": "19:30:00",
-      "venue": "The Salt Shed Indoors (Shed)",
-      "city": "Chicago",
-      "country": "USA",
-      "region": "USA",
-      "lat": 41.9063,
-      "lng": -87.659,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/boynextdoor-tour-knock-on-vol2-in-chicago-illinois-11-04-2026/event/040064D0B6018B2C"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/boynextdoor-tour-knock-on-vol2-in-chicago-illinois-11-04-2026/event/040064D0B6018B2C",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "irene-seulgi-yokohama-2026-11-04-pacifico-yokohama-f56d22",
-      "artist": "IRENE & SEULGI",
-      "tour": "IRENE & SEULGI JAPAN TOUR 2026 -blank-",
-      "type": "concert",
-      "tier": "group",
-      "date": "2026-11-04",
-      "endDate": "2026-11-05",
-      "time": "",
-      "venue": "PACIFICO Yokohama",
-      "city": "Yokohama",
-      "country": "Japan",
-      "region": "Japan",
-      "lat": 35.456,
-      "lng": 139.638,
-      "status": "presale",
-      "platforms": [
-        {
-          "key": "eplus",
-          "name": "Red Velvet JP Official",
-          "region": "Japan",
-          "color": "#f5a623",
-          "url": "https://redvelvet-jp.net/en/news/detail.php?id=1134652"
-        }
-      ],
-      "source": "https://redvelvet-jp.net/en/news/detail.php?id=1134652",
-      "poster": "#22e3d4",
-      "note": "Red Velvet sub-unit Japan tour."
-    },
-    {
-      "id": "xg-los-angeles-2026-11-05-crypto-com-arena-ae6e97",
-      "artist": "XG",
-      "tour": "XG",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-05",
-      "endDate": "2026-11-05",
-      "time": "20:00:00",
-      "venue": "Crypto.com Arena",
-      "city": "Los Angeles",
-      "country": "USA",
-      "region": "USA",
-      "lat": 34.053101,
-      "lng": -118.2649,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70w18"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70w18",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "ten-baltimore-2026-11-06-nevermore-hall-43ad50",
-      "artist": "TEN",
-      "tour": "TEN - US Showcase Tour",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-06",
-      "endDate": "2026-11-06",
-      "time": "20:00:00",
-      "venue": "Nevermore Hall",
-      "city": "Baltimore",
-      "country": "USA",
-      "region": "USA",
-      "lat": 39.290443,
-      "lng": -76.612333,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/ten-us-showcase-tour-baltimore-maryland-11-06-2026/event/15006516C7C2E3AB"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/ten-us-showcase-tour-baltimore-maryland-11-06-2026/event/15006516C7C2E3AB",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "bigbang-bangkok-2026-11-07-rajamangala-national-stadium-13a59b",
-      "artist": "BIGBANG",
-      "tour": "BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>",
-      "type": "concert",
-      "tier": "group",
-      "date": "2026-11-07",
-      "endDate": "2026-11-07",
-      "time": "",
-      "venue": "Rajamangala National Stadium",
-      "city": "Bangkok",
-      "country": "Thailand",
-      "region": "Thailand",
-      "lat": 13.755,
-      "lng": 100.622,
-      "status": "announced",
-      "platforms": [
-        {
-          "key": "ticketmelon",
-          "name": "ThaiTicketMajor",
-          "region": "Thailand",
-          "color": "#e91e63",
-          "url": "https://www.thaiticketmajor.com/concert/bigbang-2026-2027-world-tour-xx-cosmos-in-bangkok.html"
-        }
-      ],
-      "source": "https://www.ygfamily.co.kr/ko/news/notice/5884",
-      "poster": "#ff3d9a",
-      "note": "20th anniversary tour."
-    },
-    {
-      "id": "boynextdoor-new-york-2026-11-07-infosys-theater-at-madison-square-garden-b79a56",
-      "artist": "BOYNEXTDOOR",
-      "tour": "BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' IN NORTH AMERICA",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-07",
-      "endDate": "2026-11-07",
-      "time": "20:30:00",
-      "venue": "Infosys Theater at Madison Square Garden",
-      "city": "New York",
-      "country": "USA",
-      "region": "USA",
-      "lat": 40.7497062,
-      "lng": -73.9916006,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/boynextdoor-tour-knock-on-vol2-in-new-york-new-york-11-07-2026/event/3B0064CA94C8393A"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/boynextdoor-tour-knock-on-vol2-in-new-york-new-york-11-07-2026/event/3B0064CA94C8393A",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "ten-boston-2026-11-08-big-night-live-037c6b",
-      "artist": "TEN",
-      "tour": "TEN - US Showcase Tour",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-08",
-      "endDate": "2026-11-08",
-      "time": "19:00:00",
-      "venue": "Big Night Live",
-      "city": "Boston",
-      "country": "USA",
-      "region": "USA",
-      "lat": 42.365977,
-      "lng": -71.0617,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/ten-us-showcase-tour-boston-massachusetts-11-08-2026/event/0100651387BD71EB"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/ten-us-showcase-tour-boston-massachusetts-11-08-2026/event/0100651387BD71EB",
-      "poster": "#026cdf",
-      "note": ""
-    },
     {
       "id": "xg-chicago-2026-11-09-united-center-6383f6",
       "artist": "XG",
@@ -1342,6 +1081,35 @@
       "note": ""
     },
     {
+      "id": "junhee-atlanta-2026-12-05-the-loft-b062cf",
+      "artist": "Junhee",
+      "tour": "Junhee",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2026-12-05",
+      "endDate": "2026-12-05",
+      "time": "19:00:00",
+      "venue": "The Loft",
+      "city": "Atlanta",
+      "country": "USA",
+      "region": "USA",
+      "lat": 33.7918926,
+      "lng": -84.3877907,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/junhee-atlanta-georgia-12-05-2026/event/0E006564EC90617E"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/junhee-atlanta-georgia-12-05-2026/event/0E006564EC90617E",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "82major-kansas-city-2026-12-06-gem-theater-d4a75e",
       "artist": "82MAJOR",
       "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Kansas City",
@@ -1951,6 +1719,35 @@
       "note": ""
     },
     {
+      "id": "k-pop-superstars-springfield-2027-01-09-springfield-symphony-hall-5f490f",
+      "artist": "K-POP Superstars",
+      "tour": "K-POP Superstars",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "time": "17:00:00",
+      "venue": "Springfield Symphony Hall",
+      "city": "Springfield",
+      "country": "USA",
+      "region": "USA",
+      "lat": 42.1011863,
+      "lng": -72.5893003,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-superstars-springfield-massachusetts-01-09-2027/event/0100655C1BC7EC18"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-superstars-springfield-massachusetts-01-09-2027/event/0100655C1BC7EC18",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "evnne-louisville-2027-01-19-mercury-ballroom-77b53e",
       "artist": "Evnne",
       "tour": "EVNNE \"ONE TAKE\" Fan-Concert Tour",
@@ -2241,6 +2038,35 @@
       "note": ""
     },
     {
+      "id": "bigbang-inglewood-2027-03-13-sofi-stadium-048a5a",
+      "artist": "BIGBANG",
+      "tour": "BIGBANG",
+      "type": "concert",
+      "tier": "major",
+      "date": "2027-03-13",
+      "endDate": "2027-03-13",
+      "time": "20:00:00",
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "country": "USA",
+      "region": "USA",
+      "lat": 33.950529,
+      "lng": -118.343767,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/bigbang-inglewood-california-03-13-2027/event/0A00655ED2B19A8C"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/bigbang-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "enhypen-singapore-2027-03-14-singapore-indoor-stadium-0772c6",
       "artist": "ENHYPEN",
       "tour": "ENHYPEN WORLD TOUR 'BLOOD SAGA'",
@@ -2268,6 +2094,35 @@
       "source": "https://ticketmaster.sg/activity/latest",
       "poster": "#ff3d9a",
       "note": "2027 preview date."
+    },
+    {
+      "id": "kpop-club-night-lincoln-2027-05-08-bally-s-event-center-9d4dbd",
+      "artist": "KPop Club Night",
+      "tour": "KPOP Laser Spectacular",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-05-08",
+      "endDate": "2027-05-08",
+      "time": "20:00:00",
+      "venue": "Bally's Event Center",
+      "city": "Lincoln",
+      "country": "USA",
+      "region": "USA",
+      "lat": 41.892518,
+      "lng": -71.437762,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-laser-spectacular-lincoln-rhode-island-05-08-2027/event/0100655BD14C2094"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-laser-spectacular-lincoln-rhode-island-05-08-2027/event/0100655BD14C2094",
+      "poster": "#026cdf",
+      "note": ""
     },
     {
       "id": "2026-whib-1st-u-s-tour-go-up-our-era-in-tempe-tempe-2028-04-06-marquee-theatre-7",
