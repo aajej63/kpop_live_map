@@ -1,273 +1,12 @@
 {
-  "updated_at": "2026-11-16T10:20:40Z",
+  "updated_at": "2026-11-23T11:28:46Z",
   "source_counts": {
     "curated": 45,
     "bandsintown": 0,
-    "ticketmaster": 94
+    "ticketmaster": 104
   },
-  "count": 91,
+  "count": 97,
   "concerts": [
-    {
-      "id": "82major-orlando-2026-11-17-the-abbey-8c06a5",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Orlando",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-17",
-      "endDate": "2026-11-17",
-      "time": "19:00:00",
-      "venue": "The Abbey",
-      "city": "Orlando",
-      "country": "USA",
-      "region": "USA",
-      "lat": 28.541017,
-      "lng": -81.3723874,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-the-abbey-tickets/14354744"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-the-abbey-tickets/14354744",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "xg-dallas-2026-11-17-american-airlines-center-9db763",
-      "artist": "XG",
-      "tour": "XG WORLD TOUR: THE CORE IN DALLAS",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-17",
-      "endDate": "2026-11-17",
-      "time": "20:00:00",
-      "venue": "American Airlines Center",
-      "city": "Dallas",
-      "country": "USA",
-      "region": "USA",
-      "lat": 32.79067196,
-      "lng": -96.81081803,
-      "status": "sold_out",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/xg-world-tour-the-core-in-dallas-texas-11-17-2026/event/0C0064AD2B31587E"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/xg-world-tour-the-core-in-dallas-texas-11-17-2026/event/0C0064AD2B31587E",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "yves-moore-park-2026-11-17-liberty-hall-e76246",
-      "artist": "YVES",
-      "tour": "YVES. Australian Tour 2026.",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-17",
-      "endDate": "2026-11-17",
-      "time": "19:00:00",
-      "venue": "Liberty Hall",
-      "city": "Moore Park",
-      "country": "Australia",
-      "region": "Other",
-      "lat": -33.894103,
-      "lng": 151.225267,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "Other",
-          "color": "#026cdf",
-          "url": "https://www.moshtix.com.au/v2/event/yves-australian-tour-2026-/199175"
-        }
-      ],
-      "source": "https://www.moshtix.com.au/v2/event/yves-australian-tour-2026-/199175",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-atlanta-2026-11-19-ray-charles-performing-arts-center-e6a38f",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Atlanta",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-19",
-      "endDate": "2026-11-19",
-      "time": "19:00:00",
-      "venue": "Ray Charles Performing Arts Center",
-      "city": "Atlanta",
-      "country": "USA",
-      "region": "USA",
-      "lat": 33.74416,
-      "lng": -84.417107,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-ray-charles-performing-arts-center-tickets/14355584"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-ray-charles-performing-arts-center-tickets/14355584",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "boynextdoor-los-angeles-2026-11-20-peacock-theater-la-4b7fd2",
-      "artist": "BOYNEXTDOOR",
-      "tour": "BOYNEXTDOOR",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-20",
-      "endDate": "2026-11-20",
-      "time": "19:30:00",
-      "venue": "Peacock Theater - LA",
-      "city": "Los Angeles",
-      "country": "USA",
-      "region": "USA",
-      "lat": 34.0397,
-      "lng": -118.266403,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pz4o"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pz4o",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-richmond-2026-11-21-hippodrome-theater-0a088e",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Richmond",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-21",
-      "endDate": "2026-11-21",
-      "time": "19:00:00",
-      "venue": "Hippodrome Theater",
-      "city": "Richmond",
-      "country": "USA",
-      "region": "USA",
-      "lat": 37.547266,
-      "lng": -77.438049,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-hippodrome-theater-tickets/14355594"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-hippodrome-theater-tickets/14355594",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "bol4-camperdown-2026-11-21-manning-bar-26ffea",
-      "artist": "BOL4",
-      "tour": "BOL4",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-21",
-      "endDate": "2026-11-21",
-      "time": "19:30:00",
-      "venue": "Manning Bar",
-      "city": "Camperdown",
-      "country": "Australia",
-      "region": "Other",
-      "lat": -33.886691,
-      "lng": 151.188164,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "Other",
-          "color": "#026cdf",
-          "url": "https://www.moshtix.com.au/v2/event/bol4/201464"
-        }
-      ],
-      "source": "https://www.moshtix.com.au/v2/event/bol4/201464",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "triples-fort-worth-2026-11-21-will-rogers-auditorium-1533f2",
-      "artist": "tripleS",
-      "tour": "2026 tripleS World Tour [ANDLESS] in Fort Worth",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-21",
-      "endDate": "2026-11-21",
-      "time": "19:30:00",
-      "venue": "Will Rogers Auditorium",
-      "city": "Fort Worth",
-      "country": "USA",
-      "region": "USA",
-      "lat": 32.74571287,
-      "lng": -97.36582138,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/2026-triples-world-tour-andless-in-fort-worth-texas-11-21-2026/event/0C0064F0C183A168"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/2026-triples-world-tour-andless-in-fort-worth-texas-11-21-2026/event/0C0064F0C183A168",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-washington-2026-11-22-karma-dc-live-music-venue-994744",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Washington, D.C.",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-22",
-      "endDate": "2026-11-22",
-      "time": "19:00:00",
-      "venue": "Karma DC Live Music Venue",
-      "city": "Washington",
-      "country": "USA",
-      "region": "USA",
-      "lat": 38.9188956,
-      "lng": -76.9736085,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-karma-dc-live-music-venue-tickets/14355604"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-karma-dc-live-music-venue-tickets/14355604",
-      "poster": "#026cdf",
-      "note": ""
-    },
     {
       "id": "triples-los-angeles-2026-11-24-the-wiltern-9ba4d6",
       "artist": "tripleS",
@@ -1429,6 +1168,35 @@
       "note": ""
     },
     {
+      "id": "k-pop-superstars-seattle-2027-01-24-moore-theatre-6517d3",
+      "artist": "K-POP Superstars",
+      "tour": "K-POP Superstars Live",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-24",
+      "endDate": "2027-01-24",
+      "time": "17:00:00",
+      "venue": "Moore Theatre",
+      "city": "Seattle",
+      "country": "USA",
+      "region": "USA",
+      "lat": 47.61196,
+      "lng": -122.34142,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-superstars-live-seattle-washington-01-24-2027/event/0F00656ADEA8D4C5"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-superstars-live-seattle-washington-01-24-2027/event/0F00656ADEA8D4C5",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "evnne-philadelphia-2027-01-26-theatre-of-living-arts-478e49",
       "artist": "Evnne",
       "tour": "EVNNE \"ONE TAKE\" Fan-Concert Tour",
@@ -1541,6 +1309,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/the-moonlight-princesses-tribute-to-demon-joliet-illinois-01-30-2027/event/07006554D47E8049",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "k-pop-superstars-boise-2027-02-05-morrison-center-for-the-performing-arts-e3c2a9",
+      "artist": "K-POP Superstars",
+      "tour": "K-POP Superstars",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-02-05",
+      "endDate": "2027-02-05",
+      "time": "18:30:00",
+      "venue": "Morrison Center for the Performing Arts",
+      "city": "Boise",
+      "country": "USA",
+      "region": "USA",
+      "lat": 43.606728,
+      "lng": -116.207386,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-superstars-boise-idaho-02-05-2027/event/1E006571E2B8AF3C"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-superstars-boise-idaho-02-05-2027/event/1E006571E2B8AF3C",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1777,6 +1574,35 @@
       "note": ""
     },
     {
+      "id": "forever-k-pop-englewood-2027-03-20-bergen-performing-arts-center-7272d6",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-20",
+      "endDate": "2027-03-20",
+      "time": "20:00:00",
+      "venue": "Bergen Performing Arts Center",
+      "city": "Englewood",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.895358,
+      "lng": -73.97511,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-englewood-new-jersey-03-20-2027/event/00006571ED5AE264"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-englewood-new-jersey-03-20-2027/event/00006571ED5AE264",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "kpop-club-night-lincoln-2027-05-08-bally-s-event-center-9d4dbd",
       "artist": "KPop Club Night",
       "tour": "KPOP Laser Spectacular",
@@ -1820,7 +1646,7 @@
       "region": "USA",
       "lat": 47.595083,
       "lng": -122.331607,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -1849,7 +1675,7 @@
       "region": "USA",
       "lat": 37.40367671,
       "lng": -121.97034311,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -1878,7 +1704,7 @@
       "region": "USA",
       "lat": 32.70709659,
       "lng": -117.15680771,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -1889,6 +1715,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/stray-kids-world-tour-run-it-san-diego-california-05-25-2027/event/0A006567FA6836E7",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kapturecon-washington-2027-05-29-warner-theatre-3980a9",
+      "artist": "KaptureCon",
+      "tour": "KaptureCon",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-05-29",
+      "endDate": "2027-05-29",
+      "time": "18:30:00",
+      "venue": "Warner Theatre",
+      "city": "Washington",
+      "country": "USA",
+      "region": "USA",
+      "lat": 38.8961209,
+      "lng": -77.0296101,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kapturecon-washington-district-of-columbia-05-29-2027/event/150065748CC64755"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kapturecon-washington-district-of-columbia-05-29-2027/event/150065748CC64755",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1907,7 +1762,7 @@
       "region": "USA",
       "lat": 33.950529,
       "lng": -118.343767,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -1934,19 +1789,19 @@
       "city": "Arlington",
       "country": "USA",
       "region": "USA",
-      "lat": 32.74790427,
-      "lng": -97.09345578,
-      "status": "sold_out",
+      "lat": 32.7542,
+      "lng": -97.082397,
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
           "name": "Ticketmaster",
           "region": "USA",
           "color": "#026cdf",
-          "url": "https://seatgeek.com/stray-kids-tickets/arlington-texas-at-t-stadium-2027-06-03-7-30-pm/concert/18633460"
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAPU"
         }
       ],
-      "source": "https://seatgeek.com/stray-kids-tickets/arlington-texas-at-t-stadium-2027-06-03-7-30-pm/concert/18633460",
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAPU",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1965,7 +1820,7 @@
       "region": "USA",
       "lat": 39.288494,
       "lng": -76.6187,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -1994,7 +1849,7 @@
       "region": "USA",
       "lat": 29.684885,
       "lng": -95.410875,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2023,7 +1878,7 @@
       "region": "USA",
       "lat": 33.755389,
       "lng": -84.400823,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2052,7 +1907,7 @@
       "region": "USA",
       "lat": 25.957928,
       "lng": -80.238866,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2081,7 +1936,7 @@
       "region": "USA",
       "lat": 40.73340555,
       "lng": -74.17121214,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2092,6 +1947,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-newark-new-jersey-06-12-2027/event/02006565C781A756",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-newark-2027-06-13-prudential-center-a4b260",
+      "artist": "KPop Demon Hunters",
+      "tour": "KPop Demon Hunters Golden World Tour",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-06-13",
+      "endDate": "2027-06-13",
+      "time": "14:00:00",
+      "venue": "Prudential Center",
+      "city": "Newark",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.73340555,
+      "lng": -74.17121214,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-newark-new-jersey-06-13-2027/event/02006565C76FA6E6"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-newark-new-jersey-06-13-2027/event/02006565C76FA6E6",
       "poster": "#026cdf",
       "note": ""
     },
@@ -2110,7 +1994,7 @@
       "region": "USA",
       "lat": 28.538255,
       "lng": -81.402071,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2121,6 +2005,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/stray-kids-world-tour-run-it-orlando-florida-06-14-2027/event/22006564E7F05FE6",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-columbus-2027-06-15-schottenstein-center-ad8093",
+      "artist": "KPop Demon Hunters",
+      "tour": "KPop Demon Hunters Golden World Tour",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-06-15",
+      "endDate": "2027-06-15",
+      "time": "19:30:00",
+      "venue": "Schottenstein Center",
+      "city": "Columbus",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.0080079,
+      "lng": -83.0249081,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-columbus-ohio-06-15-2027/event/05006565D8E2A709"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-columbus-ohio-06-15-2027/event/05006565D8E2A709",
       "poster": "#026cdf",
       "note": ""
     },
@@ -2139,7 +2052,7 @@
       "region": "USA",
       "lat": 40.0080079,
       "lng": -83.0249081,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2168,7 +2081,7 @@
       "region": "USA",
       "lat": 41.86205404,
       "lng": -87.61682143,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2197,7 +2110,7 @@
       "region": "USA",
       "lat": 41.88124412,
       "lng": -87.67427375,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2208,6 +2121,64 @@
         }
       ],
       "source": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-chicago-illinois-06-19-2027/event/0400656612CD2D30",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "stray-kids-chicago-2027-06-19-soldier-field-48d91c",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT CHICAGO]",
+      "type": "concert",
+      "tier": "major",
+      "date": "2027-06-19",
+      "endDate": "2027-06-19",
+      "time": "19:30:00",
+      "venue": "Soldier Field",
+      "city": "Chicago",
+      "country": "USA",
+      "region": "USA",
+      "lat": 41.86205404,
+      "lng": -87.61682143,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/stray-kids-world-tour-run-it-chicago-illinois-06-19-2027/event/04006570705C1A68"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/stray-kids-world-tour-run-it-chicago-illinois-06-19-2027/event/04006570705C1A68",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-chicago-2027-06-20-united-center-b686e1",
+      "artist": "KPop Demon Hunters",
+      "tour": "KPop Demon Hunters Golden World Tour",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-06-20",
+      "endDate": "2027-06-20",
+      "time": "14:00:00",
+      "venue": "United Center",
+      "city": "Chicago",
+      "country": "USA",
+      "region": "USA",
+      "lat": 41.88124412,
+      "lng": -87.67427375,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-chicago-illinois-06-20-2027/event/0400656BC955CD1C"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-chicago-illinois-06-20-2027/event/0400656BC955CD1C",
       "poster": "#026cdf",
       "note": ""
     },
@@ -2226,7 +2197,7 @@
       "region": "USA",
       "lat": 39.277932,
       "lng": -76.622653,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2255,7 +2226,7 @@
       "region": "USA",
       "lat": 39.764064,
       "lng": -86.155507,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2284,7 +2255,7 @@
       "region": "USA",
       "lat": 40.71179844,
       "lng": -73.72602467,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2313,7 +2284,7 @@
       "region": "USA",
       "lat": 40.81359,
       "lng": -74.074493,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2342,7 +2313,7 @@
       "region": "USA",
       "lat": 40.71179844,
       "lng": -73.72602467,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2371,7 +2342,7 @@
       "region": "USA",
       "lat": 40.4388401,
       "lng": -79.9908551,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2400,7 +2371,7 @@
       "region": "USA",
       "lat": 35.225222,
       "lng": -80.839921,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2429,7 +2400,7 @@
       "region": "USA",
       "lat": 33.757796,
       "lng": -84.394569,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2440,6 +2411,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-atlanta-georgia-07-10-2027/event/0E006565CE724E36",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-sunrise-2027-07-14-amerant-bank-arena-d93d76",
+      "artist": "KPop Demon Hunters",
+      "tour": "K-Pop Demon Hunters",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-07-14",
+      "endDate": "2027-07-14",
+      "time": "19:30:00",
+      "venue": "Amerant Bank Arena",
+      "city": "Sunrise",
+      "country": "USA",
+      "region": "USA",
+      "lat": 26.238701,
+      "lng": -80.370499,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4-e"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4-e",
       "poster": "#026cdf",
       "note": ""
     },
@@ -2458,7 +2458,7 @@
       "region": "USA",
       "lat": 28.539293,
       "lng": -81.383957,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2487,7 +2487,7 @@
       "region": "USA",
       "lat": 32.79067196,
       "lng": -96.81081803,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2516,7 +2516,7 @@
       "region": "USA",
       "lat": 32.79067196,
       "lng": -96.81081803,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2545,7 +2545,7 @@
       "region": "USA",
       "lat": 33.445899,
       "lng": -112.071313,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2556,6 +2556,180 @@
         }
       ],
       "source": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-phoenix-arizona-07-24-2027/event/1900656997AF3352",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-los-angeles-2027-07-30-crypto-com-arena-fb7b14",
+      "artist": "KPop Demon Hunters",
+      "tour": "K-Pop Demon Hunters",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-07-30",
+      "endDate": "2027-07-30",
+      "time": "19:30:00",
+      "venue": "Crypto.com Arena",
+      "city": "Los Angeles",
+      "country": "USA",
+      "region": "USA",
+      "lat": 34.053101,
+      "lng": -118.2649,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf4w"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf4w",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-los-angeles-2027-07-31-crypto-com-arena-22048f",
+      "artist": "KPop Demon Hunters",
+      "tour": "K-Pop Demon Hunters",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-07-31",
+      "endDate": "2027-07-31",
+      "time": "14:00:00",
+      "venue": "Crypto.com Arena",
+      "city": "Los Angeles",
+      "country": "USA",
+      "region": "USA",
+      "lat": 34.053101,
+      "lng": -118.2649,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf4V"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf4V",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-ontario-2027-08-04-toyota-arena-ca-c0cae2",
+      "artist": "KPop Demon Hunters",
+      "tour": "K-Pop Demon Hunters",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-08-04",
+      "endDate": "2027-08-04",
+      "time": "19:30:00",
+      "venue": "Toyota Arena-CA",
+      "city": "Ontario",
+      "country": "USA",
+      "region": "USA",
+      "lat": 34.0755,
+      "lng": -117.615303,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_ZM"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_ZM",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-las-vegas-2027-08-07-t-mobile-arena-eb15dc",
+      "artist": "KPop Demon Hunters",
+      "tour": "K-Pop Demon Hunters",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-08-07",
+      "endDate": "2027-08-07",
+      "time": "14:00:00",
+      "venue": "T-Mobile Arena",
+      "city": "Las Vegas",
+      "country": "USA",
+      "region": "USA",
+      "lat": 36.124401,
+      "lng": -115.145103,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_kp"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_kp",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-oakland-2027-08-10-oakland-arena-3d1676",
+      "artist": "KPop Demon Hunters",
+      "tour": "K-Pop Demon Hunters",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-08-10",
+      "endDate": "2027-08-10",
+      "time": "19:30:00",
+      "venue": "Oakland Arena",
+      "city": "Oakland",
+      "country": "USA",
+      "region": "USA",
+      "lat": 37.737099,
+      "lng": -122.206497,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_FF"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_FF",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "kpop-demon-hunters-oakland-2027-08-11-oakland-arena-c0fca2",
+      "artist": "KPop Demon Hunters",
+      "tour": "K-Pop Demon Hunters",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-08-11",
+      "endDate": "2027-08-11",
+      "time": "19:30:00",
+      "venue": "Oakland Arena",
+      "city": "Oakland",
+      "country": "USA",
+      "region": "USA",
+      "lat": 37.737099,
+      "lng": -122.206497,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_Fa"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_Fa",
       "poster": "#026cdf",
       "note": ""
     },
@@ -2574,7 +2748,7 @@
       "region": "USA",
       "lat": 47.23634,
       "lng": -122.426834,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
