@@ -1,273 +1,12 @@
 {
-  "updated_at": "2026-11-23T11:28:46Z",
+  "updated_at": "2026-11-30T12:36:11Z",
   "source_counts": {
     "curated": 45,
     "bandsintown": 0,
-    "ticketmaster": 104
+    "ticketmaster": 119
   },
-  "count": 97,
+  "count": 109,
   "concerts": [
-    {
-      "id": "triples-los-angeles-2026-11-24-the-wiltern-9ba4d6",
-      "artist": "tripleS",
-      "tour": "2026 tripleS world tour [ANDLESS] in NA",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-24",
-      "endDate": "2026-11-24",
-      "time": "18:00:00",
-      "venue": "The Wiltern",
-      "city": "Los Angeles",
-      "country": "USA",
-      "region": "USA",
-      "lat": 34.06141494,
-      "lng": -118.30879207,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/2026-triples-world-tour-andless-in-los-angeles-california-11-24-2026/event/09006523EB64E79F"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/2026-triples-world-tour-andless-in-los-angeles-california-11-24-2026/event/09006523EB64E79F",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-corona-2026-11-25-queens-theatre-in-the-park-63ede3",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in New York City",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-25",
-      "endDate": "2026-11-25",
-      "time": "19:00:00",
-      "venue": "Queens Theatre in the Park",
-      "city": "Corona",
-      "country": "USA",
-      "region": "USA",
-      "lat": 40.74426,
-      "lng": -73.844427,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-queens-theatre-in-the-park-tickets/14355624"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-queens-theatre-in-the-park-tickets/14355624",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "triples-los-angeles-ca-2026-11-25-the-wiltern-8ce5db",
-      "artist": "tripleS",
-      "tour": "tripleS 2026 World Tour <ANDLESS>",
-      "type": "concert",
-      "tier": "group",
-      "date": "2026-11-25",
-      "endDate": "2026-11-25",
-      "time": "",
-      "venue": "The Wiltern",
-      "city": "Los Angeles, CA",
-      "country": "USA",
-      "region": "USA",
-      "lat": 34.0616,
-      "lng": -118.309,
-      "status": "announced",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/triples-tickets/artist/3042496"
-        }
-      ],
-      "source": "https://www.soompi.com/article/1856423wpp",
-      "poster": "#22e3d4",
-      "note": ""
-    },
-    {
-      "id": "82major-columbus-2026-11-27-the-king-of-clubs-9b39b3",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Columbus",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-27",
-      "endDate": "2026-11-27",
-      "time": "19:00:00",
-      "venue": "The King of Clubs",
-      "city": "Columbus",
-      "country": "USA",
-      "region": "USA",
-      "lat": 40.0936654,
-      "lng": -82.992195,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-the-king-of-clubs-tickets/14355614"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-the-king-of-clubs-tickets/14355614",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "lisa-las-vegas-2026-11-27-the-colosseum-at-caesars-palace-37e9b1",
-      "artist": "LISA",
-      "tour": "VIVA LA LISA",
-      "type": "concert",
-      "tier": "soloist",
-      "date": "2026-11-27",
-      "endDate": "2026-11-27",
-      "time": "20:00:00",
-      "venue": "The Colosseum at Caesars Palace",
-      "city": "Las Vegas",
-      "country": "USA",
-      "region": "USA",
-      "lat": 36.116156,
-      "lng": -115.175058,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-27-2026/event/3900647BA2252CC4"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-27-2026/event/3900647BA2252CC4",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-detroit-2026-11-28-garden-theater-at-midtown-5b5e36",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Detroit",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "time": "19:00:00",
-      "venue": "Garden Theater at Midtown",
-      "city": "Detroit",
-      "country": "USA",
-      "region": "USA",
-      "lat": 42.352709,
-      "lng": -83.059587,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-garden-theater-at-midtown-tickets/14355634"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-garden-theater-at-midtown-tickets/14355634",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "lisa-las-vegas-2026-11-28-the-colosseum-at-caesars-palace-31cd42",
-      "artist": "LISA",
-      "tour": "VIVA LA LISA",
-      "type": "concert",
-      "tier": "soloist",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "time": "20:00:00",
-      "venue": "The Colosseum at Caesars Palace",
-      "city": "Las Vegas",
-      "country": "USA",
-      "region": "USA",
-      "lat": 36.116156,
-      "lng": -115.175058,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-28-2026/event/3900647BA21F2CC1"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-28-2026/event/3900647BA21F2CC1",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-indianapolis-2026-11-29-basile-theatre-at-the-historic-athenaeum-80a923",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Indianapolis",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-11-29",
-      "endDate": "2026-11-29",
-      "time": "19:00:00",
-      "venue": "Basile Theatre at the Historic Athenaeum",
-      "city": "Indianapolis",
-      "country": "USA",
-      "region": "USA",
-      "lat": 39.773659,
-      "lng": -86.150162,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-basile-theatre-at-the-historic-tickets/14355644"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-basile-theatre-at-the-historic-tickets/14355644",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "lisa-las-vegas-2026-11-29-the-colosseum-at-caesars-palace-db0610",
-      "artist": "LISA",
-      "tour": "VIVA LA LISA",
-      "type": "concert",
-      "tier": "soloist",
-      "date": "2026-11-29",
-      "endDate": "2026-11-29",
-      "time": "20:00:00",
-      "venue": "The Colosseum at Caesars Palace",
-      "city": "Las Vegas",
-      "country": "USA",
-      "region": "USA",
-      "lat": 36.116156,
-      "lng": -115.175058,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-29-2026/event/39006496CA45E33B"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-29-2026/event/39006496CA45E33B",
-      "poster": "#026cdf",
-      "note": ""
-    },
     {
       "id": "82major-louisville-2026-12-01-bourbon-hall-live-c22015",
       "artist": "82MAJOR",
@@ -439,6 +178,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/junhee-world-domination-ch-02-us-atlanta-georgia-12-05-2026/event/0E006564EC90617E",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "yesung-singapore-2026-12-05-the-theatre-at-mediacorp-6e5462",
+      "artist": "Yesung",
+      "tour": "2026 YESUNG 10TH ANNIVERSARY TOUR – ABOUT THE THINGS WE CALLED ORDINARY IN SINGAPORE",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2026-12-05",
+      "endDate": "2026-12-05",
+      "time": "19:00:00",
+      "venue": "The Theatre at Mediacorp",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.2955548,
+      "lng": 103.7922409,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/26sg_yesung/3891"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/26sg_yesung/3891",
       "poster": "#026cdf",
       "note": ""
     },
@@ -702,6 +470,35 @@
       "source": "https://travelodgehotels.asia/travel-guide/kpop-concert-calendar-japan/",
       "poster": "#ff3d9a",
       "note": "3 nights at Tokyo Dome."
+    },
+    {
+      "id": "fifty-fifty-singapore-2026-12-13-capitol-theatre-798b24",
+      "artist": "FIFTY FIFTY",
+      "tour": "2026 FIFTY FIFTY Asia Fancon Tour [Still LoBubble] IN SINGAPORE",
+      "type": "fanmeeting",
+      "tier": "rising",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
+      "time": "19:30:00",
+      "venue": "Capitol Theatre",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.293484,
+      "lng": 103.8513522,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/26sg_fiftyfifty/4044"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/26sg_fiftyfifty/4044",
+      "poster": "#026cdf",
+      "note": ""
     },
     {
       "id": "k-pop-superstars-saginaw-2026-12-13-temple-theatre-e9c64f",
@@ -1023,6 +820,64 @@
       "note": ""
     },
     {
+      "id": "bts-singapore-2026-12-19-national-stadium-143644",
+      "artist": "BTS",
+      "tour": "BTS WORLD TOUR 'ARIRANG' IN SINGAPORE",
+      "type": "concert",
+      "tier": "major",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "time": "19:00:00",
+      "venue": "National Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3040126,
+      "lng": 103.8748426,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/26sg_bts/3443"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/26sg_bts/3443",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "bts-singapore-2026-12-20-national-stadium-1604fb",
+      "artist": "BTS",
+      "tour": "BTS WORLD TOUR 'ARIRANG' IN SINGAPORE",
+      "type": "concert",
+      "tier": "major",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "time": "19:00:00",
+      "venue": "National Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3040126,
+      "lng": 103.8748426,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/26sg_bts/3444"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/26sg_bts/3444",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "oneus-chicago-2026-12-20-copernicus-center-b87d15",
       "artist": "ONEUS",
       "tour": "2026 ONEUS World Tour: Full Moon",
@@ -1048,6 +903,64 @@
         }
       ],
       "source": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-chicago-illinois-12-20-2026/event/0700651C1925ABE7",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "rocky-park-min-hyuk-taguig-2026-12-20-samsung-hall-18765a",
+      "artist": "ROCKY (Park Min-hyuk)",
+      "tour": "[Fake It] 2026 ROCKY FAN CONCERT IN MANILA",
+      "type": "fanmeeting",
+      "tier": "rising",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "time": "19:00:00",
+      "venue": "Samsung Hall",
+      "city": "Taguig",
+      "country": "Philippines",
+      "region": "Philippines",
+      "lat": 14.5462329,
+      "lng": 121.0540701,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Philippines",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.ph/ticket/area/26ph_rocky/4076"
+        }
+      ],
+      "source": "https://ticketmaster.ph/ticket/area/26ph_rocky/4076",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "bts-singapore-2026-12-22-national-stadium-adf5da",
+      "artist": "BTS",
+      "tour": "BTS WORLD TOUR 'ARIRANG' IN SINGAPORE",
+      "type": "concert",
+      "tier": "major",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
+      "time": "19:00:00",
+      "venue": "National Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3040126,
+      "lng": 103.8748426,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/26sg_bts/3445"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/26sg_bts/3445",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1110,6 +1023,64 @@
       "note": ""
     },
     {
+      "id": "qwer-singapore-2027-01-08-the-theatre-at-mediacorp-847594",
+      "artist": "QWER",
+      "tour": "QWER 2nd TOUR < ROCKATION : ROCKET LAUNCH!! > IN SINGAPORE",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-08",
+      "endDate": "2027-01-08",
+      "time": "20:00:00",
+      "venue": "The Theatre at Mediacorp",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.2955548,
+      "lng": 103.7922409,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_qwer/4028"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_qwer/4028",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "doh-kyung-soo-singapore-2027-01-09-singapore-indoor-stadium-7a4e4f",
+      "artist": "Doh Kyung-soo",
+      "tour": "2026 – 2027 DOH KYUNG SOO  CONCERT TOUR [DAY OFF] IN SINGAPORE",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "time": "19:00:00",
+      "venue": "Singapore Indoor Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3005712,
+      "lng": 103.874393,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_dohkyungsoo/3907"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_dohkyungsoo/3907",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "k-pop-superstars-springfield-2027-01-09-springfield-symphony-hall-5f490f",
       "artist": "K-POP Superstars",
       "tour": "K-POP Superstars",
@@ -1139,6 +1110,93 @@
       "note": ""
     },
     {
+      "id": "qwer-singapore-2027-01-09-the-theatre-at-mediacorp-995323",
+      "artist": "QWER",
+      "tour": "QWER 2nd TOUR < ROCKATION : ROCKET LAUNCH!! > IN SINGAPORE",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "time": "18:00:00",
+      "venue": "The Theatre at Mediacorp",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.2955548,
+      "lng": 103.7922409,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_qwer/4030"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_qwer/4030",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "stray-kids-pak-kret-city-municipality-2027-01-16-impact-arena-muang-thong-thani-",
+      "artist": "Stray Kids",
+      "tour": "STRAY KIDS WORLD TOUR < RUN IT BANGKOK >",
+      "type": "concert",
+      "tier": "major",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "time": "17:00:00",
+      "venue": "Impact Arena, Muang Thong Thani",
+      "city": "Pak Kret City Municipality",
+      "country": "Thailand",
+      "region": "Thailand",
+      "lat": 13.9115621,
+      "lng": 100.5483825,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Thailand",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.co.th/ticket/area/27th_straykidsbkk/3845"
+        }
+      ],
+      "source": "https://ticketmaster.co.th/ticket/area/27th_straykidsbkk/3845",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "stray-kids-pak-kret-city-municipality-2027-01-17-impact-arena-muang-thong-thani-",
+      "artist": "Stray Kids",
+      "tour": "STRAY KIDS WORLD TOUR < RUN IT BANGKOK >",
+      "type": "concert",
+      "tier": "major",
+      "date": "2027-01-17",
+      "endDate": "2027-01-17",
+      "time": "17:00:00",
+      "venue": "Impact Arena, Muang Thong Thani",
+      "city": "Pak Kret City Municipality",
+      "country": "Thailand",
+      "region": "Thailand",
+      "lat": 13.9115621,
+      "lng": 100.5483825,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Thailand",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.co.th/ticket/area/27th_straykidsbkk/3857"
+        }
+      ],
+      "source": "https://ticketmaster.co.th/ticket/area/27th_straykidsbkk/3857",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "evnne-louisville-2027-01-19-mercury-ballroom-77b53e",
       "artist": "Evnne",
       "tour": "EVNNE \"ONE TAKE\" Fan-Concert Tour",
@@ -1164,6 +1222,64 @@
         }
       ],
       "source": "https://www.ticketmaster.com/evnne-one-take-fanconcert-tour-louisville-kentucky-01-19-2027/event/160065413A029D93",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "boynextdoor-singapore-2027-01-23-singapore-indoor-stadium-e540bb",
+      "artist": "BOYNEXTDOOR",
+      "tour": "BOYNEXTDOOR TOUR ‘KNOCK ON VOL. 2’ IN SINGAPORE",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-23",
+      "endDate": "2027-01-23",
+      "time": "17:00:00",
+      "venue": "Singapore Indoor Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3005712,
+      "lng": 103.874393,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_boynextdoor/3879"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_boynextdoor/3879",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "young-k-singapore-2027-01-23-the-star-theatre-b66b30",
+      "artist": "Young K",
+      "tour": "Young K Solo Tour < YOUNGEST > In SINGAPORE",
+      "type": "concert",
+      "tier": "soloist",
+      "date": "2027-01-23",
+      "endDate": "2027-01-23",
+      "time": "17:00:00",
+      "venue": "The Star Theatre",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.306843,
+      "lng": 103.78844,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_youngk/3844"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_youngk/3844",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1429,6 +1545,35 @@
       "note": ""
     },
     {
+      "id": "bigbang-paranaque-2027-02-20-smdc-festival-grounds-20f6b9",
+      "artist": "BIGBANG",
+      "tour": "BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN MANILA",
+      "type": "concert",
+      "tier": "major",
+      "date": "2027-02-20",
+      "endDate": "2027-02-20",
+      "time": "19:00:00",
+      "venue": "SMDC Festival Grounds",
+      "city": "Parañaque",
+      "country": "Philippines",
+      "region": "Philippines",
+      "lat": 14.5258493,
+      "lng": 120.9814287,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Philippines",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.ph/ticket/area/27ph_bigbang2027/3872"
+        }
+      ],
+      "source": "https://ticketmaster.ph/ticket/area/27ph_bigbang2027/3872",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "bts-sydney-olympic-park-2027-02-20-accor-stadium-45f54c",
       "artist": "BTS",
       "tour": "BTS WORLD TOUR 'ARIRANG' IN SYDNEY",
@@ -1483,6 +1628,93 @@
         }
       ],
       "source": "https://www.ticketmaster.com.au/bts-world-tour-arirang-in-sydney-sydney-olympic-park-21-02-2027/event/250064B688A13871",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "stray-kids-singapore-2027-03-06-singapore-indoor-stadium-a1ef60",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour < RUN IT SINGAPORE >",
+      "type": "concert",
+      "tier": "major",
+      "date": "2027-03-06",
+      "endDate": "2027-03-06",
+      "time": "18:00:00",
+      "venue": "Singapore Indoor Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3005712,
+      "lng": 103.874393,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_straykids/3850"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_straykids/3850",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "stray-kids-singapore-2027-03-07-singapore-indoor-stadium-1edfbe",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour < RUN IT SINGAPORE >",
+      "type": "concert",
+      "tier": "major",
+      "date": "2027-03-07",
+      "endDate": "2027-03-07",
+      "time": "18:00:00",
+      "venue": "Singapore Indoor Stadium",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3005712,
+      "lng": 103.874393,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_straykids/3851"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_straykids/3851",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-flint-2027-03-11-capitol-theatre-mi-21c7ef",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-11",
+      "endDate": "2027-03-11",
+      "time": "19:00:00",
+      "venue": "Capitol Theatre - MI",
+      "city": "Flint",
+      "country": "USA",
+      "region": "USA",
+      "lat": 43.013,
+      "lng": -83.688103,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxJk"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxJk",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1545,6 +1777,35 @@
       "note": "2027 preview date."
     },
     {
+      "id": "forever-k-pop-baltimore-2027-03-14-the-lyric-baltimore-221b43",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-14",
+      "endDate": "2027-03-14",
+      "time": "15:00:00",
+      "venue": "The Lyric - Baltimore",
+      "city": "Baltimore",
+      "country": "USA",
+      "region": "USA",
+      "lat": 39.293999,
+      "lng": -76.622597,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxPF"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxPF",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "forever-k-pop-washington-2027-03-17-warner-theatre-a1df7b",
       "artist": "Forever K-Pop",
       "tour": "FOREVER K-POP - A celebration concert",
@@ -1599,6 +1860,93 @@
         }
       ],
       "source": "https://www.ticketmaster.com/forever-kpop-englewood-new-jersey-03-20-2027/event/00006571ED5AE264",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-greensburg-2027-03-22-palace-theatre-greensburg-a7ac75",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-22",
+      "endDate": "2027-03-22",
+      "time": "18:00:00",
+      "venue": "Palace Theatre-Greensburg",
+      "city": "Greensburg",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.340801,
+      "lng": -79.519501,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxP8"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxP8",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-jacksonville-2027-03-26-florida-theatre-jacksonville-93938e",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-26",
+      "endDate": "2027-03-26",
+      "time": "18:00:00",
+      "venue": "Florida Theatre Jacksonville",
+      "city": "Jacksonville",
+      "country": "USA",
+      "region": "USA",
+      "lat": 30.3276,
+      "lng": -81.647003,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxPK"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxPK",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-dallas-2027-04-02-majestic-theatre-dallas-d6ed81",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-02",
+      "endDate": "2027-04-02",
+      "time": "19:00:00",
+      "venue": "Majestic Theatre Dallas",
+      "city": "Dallas",
+      "country": "USA",
+      "region": "USA",
+      "lat": 32.787399,
+      "lng": -96.798897,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf-U"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf-U",
       "poster": "#026cdf",
       "note": ""
     },
