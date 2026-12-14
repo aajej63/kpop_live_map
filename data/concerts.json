@@ -1,186 +1,12 @@
 {
-  "updated_at": "2026-12-07T12:20:44Z",
+  "updated_at": "2026-12-14T18:09:12Z",
   "source_counts": {
     "curated": 45,
     "bandsintown": 0,
-    "ticketmaster": 122
+    "ticketmaster": 135
   },
-  "count": 111,
+  "count": 124,
   "concerts": [
-    {
-      "id": "82major-coppell-2026-12-08-coppell-arts-center-10e99d",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Dallas",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-08",
-      "endDate": "2026-12-08",
-      "time": "19:00:00",
-      "venue": "Coppell Arts Center",
-      "city": "Coppell",
-      "country": "USA",
-      "region": "USA",
-      "lat": 32.9516098,
-      "lng": -97.0071543,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-coppell-arts-center-tickets/14355704"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-coppell-arts-center-tickets/14355704",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-houston-2026-12-09-rockefellers-738213",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Houston",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
-      "time": "19:00:00",
-      "venue": "Rockefellers",
-      "city": "Houston",
-      "country": "USA",
-      "region": "USA",
-      "lat": 29.7697448,
-      "lng": -95.3968124,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-rockefellers-tickets/14355724"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-rockefellers-tickets/14355724",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "oneus-san-francisco-2026-12-09-palace-of-fine-arts-faa130",
-      "artist": "ONEUS",
-      "tour": "2026 ONEUS World Tour: Full Moon",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
-      "time": "19:30:00",
-      "venue": "Palace of Fine Arts",
-      "city": "San Francisco",
-      "country": "USA",
-      "region": "USA",
-      "lat": 37.801884,
-      "lng": -122.448249,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-san-francisco-california-12-09-2026/event/1C00651CE00DE78F"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-san-francisco-california-12-09-2026/event/1C00651CE00DE78F",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-san-antonio-2026-12-11-the-rock-box-f8f4cc",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in San Antonio",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "time": "19:00:00",
-      "venue": "The Rock Box",
-      "city": "San Antonio",
-      "country": "USA",
-      "region": "USA",
-      "lat": 29.42539,
-      "lng": -98.478488,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-the-rock-box-tickets/14355754"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-the-rock-box-tickets/14355754",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "z100-s-jingle-ball-new-york-2026-12-11-madison-square-garden-6c7b23",
-      "artist": "Z100's Jingle Ball",
-      "tour": "Z100's Jingle Ball Presented by Capital One",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "time": "19:00:00",
-      "venue": "Madison Square Garden",
-      "city": "New York",
-      "country": "USA",
-      "region": "USA",
-      "lat": 40.7497062,
-      "lng": -73.9916006,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/z100s-jingle-ball-presented-by-capital-new-york-new-york-12-11-2026/event/3B0065321EE4C4C1"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/z100s-jingle-ball-presented-by-capital-new-york-new-york-12-11-2026/event/3B0065321EE4C4C1",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-mesa-2026-12-13-the-nile-theater-7d5713",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Mesa",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "time": "19:00:00",
-      "venue": "The Nile Theater",
-      "city": "Mesa",
-      "country": "USA",
-      "region": "USA",
-      "lat": 33.414796,
-      "lng": -111.834494,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-the-nile-theater-tickets/14355764"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-the-nile-theater-tickets/14355764",
-      "poster": "#026cdf",
-      "note": ""
-    },
     {
       "id": "bigbang-tokyo-2026-12-13-tokyo-dome-c79ff5",
       "artist": "BIGBANG",
@@ -209,93 +35,6 @@
       "source": "https://travelodgehotels.asia/travel-guide/kpop-concert-calendar-japan/",
       "poster": "#ff3d9a",
       "note": "3 nights at Tokyo Dome."
-    },
-    {
-      "id": "fifty-fifty-singapore-2026-12-13-capitol-theatre-798b24",
-      "artist": "FIFTY FIFTY",
-      "tour": "2026 FIFTY FIFTY Asia Fancon Tour [Still LoBubble] IN SINGAPORE",
-      "type": "fanmeeting",
-      "tier": "rising",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "time": "19:30:00",
-      "venue": "Capitol Theatre",
-      "city": "Singapore",
-      "country": "Singapore",
-      "region": "Singapore",
-      "lat": 1.293484,
-      "lng": 103.8513522,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "Singapore",
-          "color": "#026cdf",
-          "url": "https://ticketmaster.sg/ticket/area/26sg_fiftyfifty/4044"
-        }
-      ],
-      "source": "https://ticketmaster.sg/ticket/area/26sg_fiftyfifty/4044",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "k-pop-superstars-saginaw-2026-12-13-temple-theatre-e9c64f",
-      "artist": "K-POP Superstars",
-      "tour": "K-POP Superstars",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "time": "17:00:00",
-      "venue": "Temple Theatre",
-      "city": "Saginaw",
-      "country": "USA",
-      "region": "USA",
-      "lat": 43.4970856,
-      "lng": -83.9532571,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/kpop-superstars-saginaw-michigan-12-13-2026/event/0800653EA6005F7E"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/kpop-superstars-saginaw-michigan-12-13-2026/event/0800653EA6005F7E",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "kiss-108-s-jingle-ball-boston-2026-12-13-td-garden-83ea2f",
-      "artist": "Kiss 108's Jingle Ball",
-      "tour": "Kiss 108's Jingle Ball Presented By Capital One",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "time": "18:00:00",
-      "venue": "TD Garden",
-      "city": "Boston",
-      "country": "USA",
-      "region": "USA",
-      "lat": 42.365841,
-      "lng": -71.060724,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/kiss-108s-jingle-ball-presented-by-boston-massachusetts-12-13-2026/event/01006514E073E53F"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/kiss-108s-jingle-ball-presented-by-boston-massachusetts-12-13-2026/event/01006514E073E53F",
-      "poster": "#026cdf",
-      "note": ""
     },
     {
       "id": "ejae-new-york-2026-12-14-bowery-ballroom-c27b14",
@@ -874,6 +613,35 @@
         }
       ],
       "source": "https://ticketmaster.sg/ticket/area/27sg_qwer/4030",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "all-h-ours-atlanta-2027-01-13-center-stage-theater-9e6c50",
+      "artist": "ALL (H)OURS",
+      "tour": "2027 ALL(H)OURS 1st World Tour \"RISE UP\" in North America",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-13",
+      "endDate": "2027-01-13",
+      "time": "19:30:00",
+      "venue": "Center Stage Theater",
+      "city": "Atlanta",
+      "country": "USA",
+      "region": "USA",
+      "lat": 33.7918926,
+      "lng": -84.3877907,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/2027-allhours-1st-world-tour-rise-atlanta-georgia-01-13-2027/event/0E00658B97046F6D"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/2027-allhours-1st-world-tour-rise-atlanta-georgia-01-13-2027/event/0E00658B97046F6D",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1458,6 +1226,35 @@
       "note": ""
     },
     {
+      "id": "forever-k-pop-waukee-2027-03-09-vibrant-music-hall-2cc72e",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-09",
+      "endDate": "2027-03-09",
+      "time": "18:30:00",
+      "venue": "Vibrant Music Hall",
+      "city": "Waukee",
+      "country": "USA",
+      "region": "USA",
+      "lat": 41.58096,
+      "lng": -93.8544,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-waukee-iowa-03-09-2027/event/21006585A3CA106C"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-waukee-iowa-03-09-2027/event/21006585A3CA106C",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "forever-k-pop-flint-2027-03-11-capitol-theatre-mi-21c7ef",
       "artist": "Forever K-Pop",
       "tour": "Forever K-Pop",
@@ -1690,6 +1487,35 @@
       "note": ""
     },
     {
+      "id": "justb-k-pop-rave-2027-north-america-tour-atlanta-2027-03-17-center-stage-theater",
+      "artist": "JUSTB - K-POP RAVE 2027 | NORTH AMERICA TOUR",
+      "tour": "JUSTB - K-POP RAVE 2027 | NORTH AMERICA TOUR",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-17",
+      "endDate": "2027-03-17",
+      "time": "19:30:00",
+      "venue": "Center Stage Theater",
+      "city": "Atlanta",
+      "country": "USA",
+      "region": "USA",
+      "lat": 33.7918926,
+      "lng": -84.3877907,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/justb-kpop-rave-2027-north-america-atlanta-georgia-03-17-2027/event/0E006589AAE2A136"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/justb-kpop-rave-2027-north-america-atlanta-georgia-03-17-2027/event/0E006589AAE2A136",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "forever-k-pop-reading-2027-03-18-the-santander-performing-arts-center-e85da4",
       "artist": "Forever K-Pop",
       "tour": "FOREVER K-Pop: A Celebration Concert",
@@ -1777,6 +1603,64 @@
       "note": ""
     },
     {
+      "id": "forever-k-pop-red-bank-2027-03-21-hackensack-meridian-health-theatre-at-the-coun",
+      "artist": "Forever K-Pop",
+      "tour": "FOREVER K-Pop: A Celebration Concert",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-21",
+      "endDate": "2027-03-21",
+      "time": "15:00:00",
+      "venue": "Hackensack Meridian Health Theatre at the Count Basie Center ",
+      "city": "Red Bank",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.349071,
+      "lng": -74.07022,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-a-celebration-concert-red-bank-new-jersey-03-21-2027/event/1D006582B00E3629"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-a-celebration-concert-red-bank-new-jersey-03-21-2027/event/1D006582B00E3629",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "just-b-chicago-2027-03-21-outset-e109fd",
+      "artist": "Just B",
+      "tour": "JUSTB - K-POP RAVE 2027 | NORTH AMERICA TOUR",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-21",
+      "endDate": "2027-03-21",
+      "time": "17:30:00",
+      "venue": "Outset",
+      "city": "Chicago",
+      "country": "USA",
+      "region": "USA",
+      "lat": 41.91287,
+      "lng": -87.6634,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/justb-kpop-rave-2027-north-america-chicago-illinois-03-21-2027/event/04006589CCDC831B"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/justb-kpop-rave-2027-north-america-chicago-illinois-03-21-2027/event/04006589CCDC831B",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "forever-k-pop-greensburg-2027-03-22-palace-theatre-greensburg-a7ac75",
       "artist": "Forever K-Pop",
       "tour": "Forever K-Pop",
@@ -1831,6 +1715,64 @@
         }
       ],
       "source": "https://www.ticketmaster.com/forever-kpop-louisville-kentucky-03-24-2027/event/16006577066FA952",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-sandy-springs-2027-03-25-sandy-springs-performing-arts-center-7f31",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-25",
+      "endDate": "2027-03-25",
+      "time": "19:00:00",
+      "venue": "Sandy Springs Performing Arts Center",
+      "city": "Sandy Springs",
+      "country": "USA",
+      "region": "USA",
+      "lat": 33.932499,
+      "lng": -84.385201,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkvqe"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAkvqe",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "just-b-minneapolis-2027-03-25-varsity-theater-d2218f",
+      "artist": "Just B",
+      "tour": "JustB KPOP Rave 2027",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-25",
+      "endDate": "2027-03-25",
+      "time": "18:30:00",
+      "venue": "Varsity Theater",
+      "city": "Minneapolis",
+      "country": "USA",
+      "region": "USA",
+      "lat": 44.980837,
+      "lng": -93.237034,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/justb-kpop-rave-2027-minneapolis-minnesota-03-25-2027/event/0600658902323DD8"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/justb-kpop-rave-2027-minneapolis-minnesota-03-25-2027/event/0600658902323DD8",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1893,6 +1835,122 @@
       "note": ""
     },
     {
+      "id": "forever-k-pop-fort-pierce-2027-03-27-sunrise-theatre-3d4d8e",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-27",
+      "endDate": "2027-03-27",
+      "time": "15:00:00",
+      "venue": "Sunrise Theatre",
+      "city": "Fort Pierce",
+      "country": "USA",
+      "region": "USA",
+      "lat": 27.446732,
+      "lng": -80.323899,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-fort-pierce-florida-03-27-2027/event/0D006589E54A3080"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-fort-pierce-florida-03-27-2027/event/0D006589E54A3080",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "just-b-salt-lake-city-2027-03-27-the-depot-a82284",
+      "artist": "Just B",
+      "tour": "JustB KPOP Rave 2027",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-27",
+      "endDate": "2027-03-27",
+      "time": "18:30:00",
+      "venue": "The Depot",
+      "city": "Salt Lake City",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.76963375,
+      "lng": -111.90302543,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/justb-kpop-rave-2027-salt-lake-city-utah-03-27-2027/event/1E006588B27155BE"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/justb-kpop-rave-2027-salt-lake-city-utah-03-27-2027/event/1E006588B27155BE",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-pensacola-2027-03-29-pensacola-saenger-theatre-f26605",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-29",
+      "endDate": "2027-03-29",
+      "time": "18:30:00",
+      "venue": "Pensacola Saenger Theatre",
+      "city": "Pensacola",
+      "country": "USA",
+      "region": "USA",
+      "lat": 30.4114288,
+      "lng": -87.2150604,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-pensacola-florida-03-29-2027/event/1B006581C772C108"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-pensacola-florida-03-29-2027/event/1B006581C772C108",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "just-b-denver-2027-03-29-summit-music-hall-03e726",
+      "artist": "Just B",
+      "tour": "Just B KPOP Rave 2027",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-29",
+      "endDate": "2027-03-29",
+      "time": "18:30:00",
+      "venue": "Summit Music Hall",
+      "city": "Denver",
+      "country": "USA",
+      "region": "USA",
+      "lat": 39.75333786,
+      "lng": -104.99507141,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/just-b-kpop-rave-2027-denver-colorado-03-29-2027/event/1E006588D1637A9B"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/just-b-kpop-rave-2027-denver-colorado-03-29-2027/event/1E006588D1637A9B",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "forever-k-pop-montgomery-2027-03-30-montgomery-performing-arts-centre-3d2cd5",
       "artist": "Forever K-Pop",
       "tour": "Forever K-Pop",
@@ -1918,6 +1976,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/forever-kpop-montgomery-alabama-03-30-2027/event/20006577AB5928F9",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-shreveport-2027-03-31-shreveport-municipal-memorial-auditorium-ef7",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-31",
+      "endDate": "2027-03-31",
+      "time": "18:30:00",
+      "venue": "Shreveport Municipal Memorial Auditorium",
+      "city": "Shreveport",
+      "country": "USA",
+      "region": "USA",
+      "lat": 32.5078241,
+      "lng": -93.7534706,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-shreveport-louisiana-03-31-2027/event/1B00657EDA231ED4"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-shreveport-louisiana-03-31-2027/event/1B00657EDA231ED4",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1980,6 +2067,35 @@
       "note": ""
     },
     {
+      "id": "forever-k-pop-los-angeles-2027-04-08-the-wiltern-05288d",
+      "artist": "Forever K-Pop",
+      "tour": "FOREVER K-POP - A celebration concert",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-08",
+      "endDate": "2027-04-08",
+      "time": "19:00:00",
+      "venue": "The Wiltern",
+      "city": "Los Angeles",
+      "country": "USA",
+      "region": "USA",
+      "lat": 34.06141494,
+      "lng": -118.30879207,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-a-celebration-concert-los-angeles-california-04-08-2027/event/09006584E0204A51"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-a-celebration-concert-los-angeles-california-04-08-2027/event/09006584E0204A51",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "forever-k-pop-reno-2027-04-09-grand-sierra-resort-and-casino-72b61b",
       "artist": "Forever K-Pop",
       "tour": "Forever K-Pop",
@@ -2005,6 +2121,209 @@
         }
       ],
       "source": "https://www.ticketmaster.com/forever-kpop-reno-nevada-04-09-2027/event/1700656DAF3B55C3",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-chicago-2027-04-14-wintrust-arena-74e594",
+      "artist": "Taemin",
+      "tour": "2026-27 TAEMIN WORLD TOUR <LiMiNaL> in Chicago",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-14",
+      "endDate": "2027-04-14",
+      "time": "20:00:00",
+      "venue": "Wintrust Arena",
+      "city": "Chicago",
+      "country": "USA",
+      "region": "USA",
+      "lat": 41.853079,
+      "lng": -87.62201,
+      "status": "announced",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-chicago-illinois-04-14-2027/event/0700651587B4462D"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-chicago-illinois-04-14-2027/event/0700651587B4462D",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "rain-lincoln-2027-04-16-the-venue-at-thunder-valley-casino-resort-9b2bf1",
+      "artist": "Rain",
+      "tour": "The Rain: The Smoke Tour",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-16",
+      "endDate": "2027-04-16",
+      "time": "19:30:00",
+      "venue": "The Venue at Thunder Valley Casino Resort",
+      "city": "Lincoln",
+      "country": "USA",
+      "region": "USA",
+      "lat": 38.84026,
+      "lng": -121.31368,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/the-rain-the-smoke-tour-lincoln-california-04-16-2027/event/1C00658ABBFBDBB8"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/the-rain-the-smoke-tour-lincoln-california-04-16-2027/event/1C00658ABBFBDBB8",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-new-york-2027-04-16-infosys-theater-at-madison-square-garden-192f31",
+      "artist": "Taemin",
+      "tour": "2026-27 TAEMIN WORLD TOUR <LiMiNaL> in [NEW YORK]",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-16",
+      "endDate": "2027-04-16",
+      "time": "20:00:00",
+      "venue": "Infosys Theater at Madison Square Garden",
+      "city": "New York",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.7497062,
+      "lng": -73.9916006,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-new-york-new-york-04-16-2027/event/3B0065827F3D1329"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-new-york-new-york-04-16-2027/event/3B0065827F3D1329",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-grand-prairie-2027-04-20-texas-trust-cu-theatre-49a618",
+      "artist": "Taemin",
+      "tour": "Taemin",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-20",
+      "endDate": "2027-04-20",
+      "time": "20:00:00",
+      "venue": "Texas Trust CU Theatre",
+      "city": "Grand Prairie",
+      "country": "USA",
+      "region": "USA",
+      "lat": 32.773998,
+      "lng": -97.005203,
+      "status": "announced",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_Q6"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_Q6",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-las-vegas-2027-04-23-dolby-live-f24173",
+      "artist": "Taemin",
+      "tour": "2026-2027 TAEMIN WORLD TOUR <LiMiNaL> in LAS VEGAS",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-23",
+      "endDate": "2027-04-23",
+      "time": "20:00:00",
+      "venue": "Dolby Live",
+      "city": "Las Vegas",
+      "country": "USA",
+      "region": "USA",
+      "lat": 36.103949,
+      "lng": -115.174805,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/20262027-taemin-world-tour-liminal-in-las-vegas-nevada-04-23-2027/event/2E006583D5075C9C"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/20262027-taemin-world-tour-liminal-in-las-vegas-nevada-04-23-2027/event/2E006583D5075C9C",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-los-angeles-2027-04-24-shrine-auditorium-ca-38d333",
+      "artist": "Taemin",
+      "tour": "Taemin",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-24",
+      "endDate": "2027-04-24",
+      "time": "20:00:00",
+      "venue": "Shrine Auditorium-CA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "region": "USA",
+      "lat": 34.027599,
+      "lng": -118.285004,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzjk"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzjk",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-san-francisco-2027-04-26-the-theater-at-bill-graham-civic-auditorium-8ff1",
+      "artist": "Taemin",
+      "tour": "2026-27 TAEMIN WORLD TOUR <LiMiNaL> in SAN FRANCISCO",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-26",
+      "endDate": "2027-04-26",
+      "time": "20:00:00",
+      "venue": "The Theater at Bill Graham Civic Auditorium",
+      "city": "San Francisco",
+      "country": "USA",
+      "region": "USA",
+      "lat": 37.77833,
+      "lng": -122.41743,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-san-francisco-california-04-26-2027/event/1C0065780ECCE4E3"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-san-francisco-california-04-26-2027/event/1C0065780ECCE4E3",
       "poster": "#026cdf",
       "note": ""
     },
@@ -3223,6 +3542,64 @@
         }
       ],
       "source": "https://www.ticketmaster.com/kpopworld-2026-festival-friday-only-san-antonio-texas-09-17-2028/event/3A0064F5979E75C7",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-newark-2028-09-26-prudential-center-01388c",
+      "artist": "Taemin",
+      "tour": "2026-27 TAEMIN WORLD TOUR <LiMiNaL> In NEWARK",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2028-09-26",
+      "endDate": "2028-09-26",
+      "time": "20:00:00",
+      "venue": "Prudential Center",
+      "city": "Newark",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.73340555,
+      "lng": -74.17121214,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-newark-new-jersey-09-26-2028/event/02006515AB91F226"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-newark-new-jersey-09-26-2028/event/02006515AB91F226",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "taemin-san-jose-2028-09-26-sap-center-at-san-jose-742c51",
+      "artist": "Taemin",
+      "tour": "2026-27 TAEMIN WORLD TOUR <LiMiNaL> IN SAN JOSE",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2028-09-26",
+      "endDate": "2028-09-26",
+      "time": "20:00:00",
+      "venue": "SAP Center at San Jose",
+      "city": "San Jose",
+      "country": "USA",
+      "region": "USA",
+      "lat": 37.332778,
+      "lng": -121.901111,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-san-jose-california-09-26-2028/event/1C0065149A5C1108"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/202627-taemin-world-tour-liminal-in-san-jose-california-09-26-2028/event/1C0065149A5C1108",
       "poster": "#026cdf",
       "note": ""
     }
