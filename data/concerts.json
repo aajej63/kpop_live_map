@@ -1,186 +1,12 @@
 {
-  "updated_at": "2026-12-14T18:09:12Z",
+  "updated_at": "2026-12-21T09:53:26Z",
   "source_counts": {
     "curated": 45,
     "bandsintown": 0,
-    "ticketmaster": 135
+    "ticketmaster": 131
   },
-  "count": 124,
+  "count": 120,
   "concerts": [
-    {
-      "id": "bigbang-tokyo-2026-12-13-tokyo-dome-c79ff5",
-      "artist": "BIGBANG",
-      "tour": "BIGBANG 2026 WORLD TOUR",
-      "type": "concert",
-      "tier": "group",
-      "date": "2026-12-13",
-      "endDate": "2026-12-15",
-      "time": "",
-      "venue": "Tokyo Dome",
-      "city": "Tokyo",
-      "country": "Japan",
-      "region": "Japan",
-      "lat": 35.7056,
-      "lng": 139.7519,
-      "status": "announced",
-      "platforms": [
-        {
-          "key": "lawson",
-          "name": "Lawson Ticket",
-          "region": "Japan",
-          "color": "#0068b7",
-          "url": "https://bigbang2026worldtour.com/"
-        }
-      ],
-      "source": "https://travelodgehotels.asia/travel-guide/kpop-concert-calendar-japan/",
-      "poster": "#ff3d9a",
-      "note": "3 nights at Tokyo Dome."
-    },
-    {
-      "id": "ejae-new-york-2026-12-14-bowery-ballroom-c27b14",
-      "artist": "EJAE",
-      "tour": "Christmas in New York with EJAE: A Holiday Show!",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
-      "time": "19:00:00",
-      "venue": "Bowery Ballroom",
-      "city": "New York",
-      "country": "USA",
-      "region": "USA",
-      "lat": 40.720364,
-      "lng": -73.993542,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/christmas-in-new-york-with-ejae-new-york-new-york-12-14-2026/event/0000656ACBDDFD6C"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/christmas-in-new-york-with-ejae-new-york-new-york-12-14-2026/event/0000656ACBDDFD6C",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "hot-99-5-s-jingle-ball-washington-2026-12-14-capital-one-arena-93a49c",
-      "artist": "Hot 99.5's Jingle Ball",
-      "tour": "Hot 99.5's Jingle Ball Presented By Capital One",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
-      "time": "19:30:00",
-      "venue": "Capital One Arena",
-      "city": "Washington",
-      "country": "USA",
-      "region": "USA",
-      "lat": 38.897412,
-      "lng": -77.020029,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/hot-995s-jingle-ball-presented-by-washington-district-of-columbia-12-14-2026/event/150065148F1E5A24"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/hot-995s-jingle-ball-presented-by-washington-district-of-columbia-12-14-2026/event/150065148F1E5A24",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-santa-ana-2026-12-15-yost-theater-da2e4c",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in Santa Ana",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "time": "19:00:00",
-      "venue": "Yost Theater",
-      "city": "Santa Ana",
-      "country": "USA",
-      "region": "USA",
-      "lat": 33.747426,
-      "lng": -117.865195,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-yost-theater-tickets/14355774"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-yost-theater-tickets/14355774",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "oneus-new-york-city-2026-12-16-palladium-times-square-ab3351",
-      "artist": "ONEUS",
-      "tour": "2026 ONEUS World Tour: Full Moon",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
-      "time": "19:30:00",
-      "venue": "Palladium Times Square ",
-      "city": "New York City",
-      "country": "USA",
-      "region": "USA",
-      "lat": 40.757201,
-      "lng": -73.985763,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-new-york-city-new-york-12-16-2026/event/0000651CB9C33ADB"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-new-york-city-new-york-12-16-2026/event/0000651CB9C33ADB",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "82major-san-francisco-2026-12-17-great-american-music-hall-af3e74",
-      "artist": "82MAJOR",
-      "tour": "2026 82MAJOR [82CLUB : out of control] TOUR in San Francisco",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "time": "19:00:00",
-      "venue": "Great American Music Hall",
-      "city": "San Francisco",
-      "country": "USA",
-      "region": "USA",
-      "lat": 37.784801,
-      "lng": -122.418823,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketweb.com/event/2026-82major-82club-out-great-american-music-hall-tickets/14355784"
-        }
-      ],
-      "source": "https://www.ticketweb.com/event/2026-82major-82club-out-great-american-music-hall-tickets/14355784",
-      "poster": "#026cdf",
-      "note": ""
-    },
     {
       "id": "bts-singapore-2026-12-17-singapore-national-stadium-b4f17b",
       "artist": "BTS",
@@ -209,209 +35,6 @@
       "source": "https://www.klook.com/blog/bts-world-tour-arirang-singapore/",
       "poster": "#ff3d9a",
       "note": "Klook official experience partner."
-    },
-    {
-      "id": "kpop-club-night-new-york-2026-12-18-irving-plaza-powered-by-verizon-5g-20652a",
-      "artist": "KPop Club Night",
-      "tour": "KPop Club Night (18+)",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": "22:00:00",
-      "venue": "Irving Plaza Powered By Verizon 5G",
-      "city": "New York",
-      "country": "USA",
-      "region": "USA",
-      "lat": 40.734917,
-      "lng": -73.9884469,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/kpop-club-night-18-new-york-new-york-12-18-2026/event/00006553EB8013E5"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/kpop-club-night-18-new-york-new-york-12-18-2026/event/00006553EB8013E5",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "next-level-k-pop-houston-2026-12-18-white-oak-music-hall-upstairs-83ae4c",
-      "artist": "Next Level K-Pop",
-      "tour": "Next Level K-Pop",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": "21:00:00",
-      "venue": "White Oak Music Hall - Upstairs ",
-      "city": "Houston",
-      "country": "USA",
-      "region": "USA",
-      "lat": 29.78627,
-      "lng": -95.36562,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/next-level-kpop-houston-texas-12-18-2026/event/3A00656AAC54B60A"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/next-level-kpop-houston-texas-12-18-2026/event/3A00656AAC54B60A",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "oneus-atlanta-2026-12-18-center-stage-theater-85118e",
-      "artist": "ONEUS",
-      "tour": "2026 ONEUS World Tour: Full Moon",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": "19:30:00",
-      "venue": "Center Stage Theater",
-      "city": "Atlanta",
-      "country": "USA",
-      "region": "USA",
-      "lat": 33.7918926,
-      "lng": -84.3877907,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-atlanta-georgia-12-18-2026/event/0E00651CE229BA47"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-atlanta-georgia-12-18-2026/event/0E00651CE229BA47",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "bts-singapore-2026-12-19-national-stadium-143644",
-      "artist": "BTS",
-      "tour": "BTS WORLD TOUR 'ARIRANG' IN SINGAPORE",
-      "type": "concert",
-      "tier": "major",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "time": "19:00:00",
-      "venue": "National Stadium",
-      "city": "Singapore",
-      "country": "Singapore",
-      "region": "Singapore",
-      "lat": 1.3040126,
-      "lng": 103.8748426,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "Singapore",
-          "color": "#026cdf",
-          "url": "https://ticketmaster.sg/ticket/area/26sg_bts/3443"
-        }
-      ],
-      "source": "https://ticketmaster.sg/ticket/area/26sg_bts/3443",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "bts-singapore-2026-12-20-national-stadium-1604fb",
-      "artist": "BTS",
-      "tour": "BTS WORLD TOUR 'ARIRANG' IN SINGAPORE",
-      "type": "concert",
-      "tier": "major",
-      "date": "2026-12-20",
-      "endDate": "2026-12-20",
-      "time": "19:00:00",
-      "venue": "National Stadium",
-      "city": "Singapore",
-      "country": "Singapore",
-      "region": "Singapore",
-      "lat": 1.3040126,
-      "lng": 103.8748426,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "Singapore",
-          "color": "#026cdf",
-          "url": "https://ticketmaster.sg/ticket/area/26sg_bts/3444"
-        }
-      ],
-      "source": "https://ticketmaster.sg/ticket/area/26sg_bts/3444",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "oneus-chicago-2026-12-20-copernicus-center-b87d15",
-      "artist": "ONEUS",
-      "tour": "2026 ONEUS World Tour: Full Moon",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-20",
-      "endDate": "2026-12-20",
-      "time": "19:30:00",
-      "venue": "Copernicus Center",
-      "city": "Chicago",
-      "country": "USA",
-      "region": "USA",
-      "lat": 41.968303,
-      "lng": -87.75861,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-chicago-illinois-12-20-2026/event/0700651C1925ABE7"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/2026-oneus-world-tour-full-moon-chicago-illinois-12-20-2026/event/0700651C1925ABE7",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "rocky-park-min-hyuk-taguig-2026-12-20-samsung-hall-18765a",
-      "artist": "ROCKY (Park Min-hyuk)",
-      "tour": "[Fake It] 2026 ROCKY FAN CONCERT IN MANILA",
-      "type": "fanmeeting",
-      "tier": "rising",
-      "date": "2026-12-20",
-      "endDate": "2026-12-20",
-      "time": "19:00:00",
-      "venue": "Samsung Hall",
-      "city": "Taguig",
-      "country": "Philippines",
-      "region": "Philippines",
-      "lat": 14.5462329,
-      "lng": 121.0540701,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "Philippines",
-          "color": "#026cdf",
-          "url": "https://ticketmaster.ph/ticket/area/26ph_rocky/4076"
-        }
-      ],
-      "source": "https://ticketmaster.ph/ticket/area/26ph_rocky/4076",
-      "poster": "#026cdf",
-      "note": ""
     },
     {
       "id": "bts-singapore-2026-12-22-national-stadium-adf5da",
@@ -642,6 +265,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/2027-allhours-1st-world-tour-rise-atlanta-georgia-01-13-2027/event/0E00658B97046F6D",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "k-pop-superstars-athens-2027-01-16-classic-center-theatre-80c874",
+      "artist": "K-POP Superstars",
+      "tour": "K-POP Superstars",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "time": "17:30:00",
+      "venue": "Classic Center Theatre",
+      "city": "Athens",
+      "country": "USA",
+      "region": "USA",
+      "lat": 34.005199,
+      "lng": -83.347504,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7s0o"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AA7s0o",
       "poster": "#026cdf",
       "note": ""
     },
@@ -907,6 +559,35 @@
       "note": ""
     },
     {
+      "id": "iu-bocaue-2027-01-30-philippine-sports-stadium-68d00f",
+      "artist": "IU",
+      "tour": "2027 IU WORLD TOUR CONCERT < A Known Person > IN BULACAN",
+      "type": "concert",
+      "tier": "soloist",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "time": "18:00:00",
+      "venue": "Philippine Sports Stadium",
+      "city": "Bocaue",
+      "country": "Philippines",
+      "region": "Philippines",
+      "lat": 14.7949047,
+      "lng": 120.9507088,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Philippines",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.ph/ticket/area/27ph_iu/4132"
+        }
+      ],
+      "source": "https://ticketmaster.ph/ticket/area/27ph_iu/4132",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "k-pop-superstars-miami-beach-2027-01-30-the-fillmore-miami-beach-at-jackie-gleas",
       "artist": "K-POP Superstars",
       "tour": "K-POP Superstars",
@@ -961,6 +642,64 @@
         }
       ],
       "source": "https://www.ticketmaster.com/the-moonlight-princesses-tribute-to-demon-joliet-illinois-01-30-2027/event/07006554D47E8049",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "iu-bocaue-2027-01-31-philippine-sports-stadium-4c0ace",
+      "artist": "IU",
+      "tour": "2027 IU WORLD TOUR CONCERT < A Known Person > IN BULACAN",
+      "type": "concert",
+      "tier": "soloist",
+      "date": "2027-01-31",
+      "endDate": "2027-01-31",
+      "time": "18:00:00",
+      "venue": "Philippine Sports Stadium",
+      "city": "Bocaue",
+      "country": "Philippines",
+      "region": "Philippines",
+      "lat": 14.7949047,
+      "lng": 120.9507088,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Philippines",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.ph/ticket/area/27ph_iu/4133"
+        }
+      ],
+      "source": "https://ticketmaster.ph/ticket/area/27ph_iu/4133",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "evnne-houston-2027-02-02-warehouse-live-midtown-9ecc5f",
+      "artist": "Evnne",
+      "tour": "Evnne",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-02-02",
+      "endDate": "2027-02-02",
+      "time": "19:30:00",
+      "venue": "Warehouse Live Midtown",
+      "city": "Houston",
+      "country": "USA",
+      "region": "USA",
+      "lat": 29.741199,
+      "lng": -95.391098,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPF"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPF",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1077,6 +816,64 @@
         }
       ],
       "source": "https://www.ticketmaster.com.au/bts-world-tour-arirang-in-melbourne-docklands-13-02-2027/event/250064BBD99FD437",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "golden-a-k-pop-party-raleigh-2027-02-13-the-ritz-33afe0",
+      "artist": "GOLDEN: A K-Pop Party",
+      "tour": "Golden:A K-Pop Party",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-02-13",
+      "endDate": "2027-02-13",
+      "time": "10:30:00",
+      "venue": "The Ritz",
+      "city": "Raleigh",
+      "country": "USA",
+      "region": "USA",
+      "lat": 35.815896,
+      "lng": -78.619991,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/goldena-kpop-party-raleigh-north-carolina-02-13-2027/event/2D00658EA6AF78CC"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/goldena-kpop-party-raleigh-north-carolina-02-13-2027/event/2D00658EA6AF78CC",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "akmu-singapore-2027-02-19-star-theatre-ad354c",
+      "artist": "AKMU",
+      "tour": "AKMU ASIA TOUR 2027  [AKDONGDEUL] IN SINGAPORE",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-02-19",
+      "endDate": "2027-02-19",
+      "time": "20:00:00",
+      "venue": "Star Theatre",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "lat": 1.3066531,
+      "lng": 103.7886378,
+      "status": "sold_out",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "Singapore",
+          "color": "#026cdf",
+          "url": "https://ticketmaster.sg/ticket/area/27sg_akmu/4154"
+        }
+      ],
+      "source": "https://ticketmaster.sg/ticket/area/27sg_akmu/4154",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1251,6 +1048,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com/forever-kpop-waukee-iowa-03-09-2027/event/21006585A3CA106C",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "forever-k-pop-champaign-2027-03-10-virginia-theatre-4683b3",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-03-10",
+      "endDate": "2027-03-10",
+      "time": "18:30:00",
+      "venue": "Virginia Theatre",
+      "city": "Champaign",
+      "country": "USA",
+      "region": "USA",
+      "lat": 40.115398,
+      "lng": -88.243797,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkA79"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAkA79",
       "poster": "#026cdf",
       "note": ""
     },
@@ -1849,7 +1675,7 @@
       "region": "USA",
       "lat": 27.446732,
       "lng": -80.323899,
-      "status": "sold_out",
+      "status": "on_sale",
       "platforms": [
         {
           "key": "ticketmaster",
@@ -2009,6 +1835,35 @@
       "note": ""
     },
     {
+      "id": "forever-k-pop-houston-2027-04-01-bayou-music-center-08e396",
+      "artist": "Forever K-Pop",
+      "tour": "Forever K-Pop",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-01",
+      "endDate": "2027-04-01",
+      "time": "19:30:00",
+      "venue": "Bayou Music Center",
+      "city": "Houston",
+      "country": "USA",
+      "region": "USA",
+      "lat": 29.7628087,
+      "lng": -95.3672891,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/forever-kpop-houston-texas-04-01-2027/event/3A00658B94286A67"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/forever-kpop-houston-texas-04-01-2027/event/3A00658B94286A67",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "forever-k-pop-dallas-2027-04-02-majestic-theatre-dallas-d6ed81",
       "artist": "Forever K-Pop",
       "tour": "Forever K-Pop",
@@ -2125,6 +1980,35 @@
       "note": ""
     },
     {
+      "id": "forever-k-pop-thousand-oaks-2027-04-11-fred-kavli-theatre-b-of-a-performing-arts",
+      "artist": "Forever K-Pop",
+      "tour": "TOArts presents Forever K-POP: The Concert",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-04-11",
+      "endDate": "2027-04-11",
+      "time": "15:00:00",
+      "venue": "Fred Kavli Theatre- B of A Performing Arts Center,Thousand Oaks",
+      "city": "Thousand Oaks",
+      "country": "USA",
+      "region": "USA",
+      "lat": 34.175071,
+      "lng": -118.849491,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/toarts-presents-forever-kpop-the-concert-thousand-oaks-california-04-11-2027/event/0B006581E9204897"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/toarts-presents-forever-kpop-the-concert-thousand-oaks-california-04-11-2027/event/0B006581E9204897",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
       "id": "taemin-chicago-2027-04-14-wintrust-arena-74e594",
       "artist": "Taemin",
       "tour": "2026-27 TAEMIN WORLD TOUR <LiMiNaL> in Chicago",
@@ -2161,7 +2045,7 @@
       "tier": "rising",
       "date": "2027-04-16",
       "endDate": "2027-04-16",
-      "time": "19:30:00",
+      "time": "20:00:00",
       "venue": "The Venue at Thunder Valley Casino Resort",
       "city": "Lincoln",
       "country": "USA",
