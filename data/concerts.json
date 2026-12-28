@@ -1,128 +1,12 @@
 {
-  "updated_at": "2026-12-21T09:53:26Z",
+  "updated_at": "2026-12-28T10:34:53Z",
   "source_counts": {
     "curated": 45,
     "bandsintown": 0,
-    "ticketmaster": 131
+    "ticketmaster": 130
   },
-  "count": 120,
+  "count": 117,
   "concerts": [
-    {
-      "id": "bts-singapore-2026-12-17-singapore-national-stadium-b4f17b",
-      "artist": "BTS",
-      "tour": "BTS WORLD TOUR 'ARIRANG'",
-      "type": "concert",
-      "tier": "group",
-      "date": "2026-12-17",
-      "endDate": "2026-12-22",
-      "time": "",
-      "venue": "Singapore National Stadium",
-      "city": "Singapore",
-      "country": "Singapore",
-      "region": "Singapore",
-      "lat": 1.304,
-      "lng": 103.8746,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "klook",
-          "name": "Klook",
-          "region": "Singapore",
-          "color": "#ff5722",
-          "url": "https://www.klook.com/event-detail/102000923-bts-world-tour-arirang-sg/"
-        }
-      ],
-      "source": "https://www.klook.com/blog/bts-world-tour-arirang-singapore/",
-      "poster": "#ff3d9a",
-      "note": "Klook official experience partner."
-    },
-    {
-      "id": "bts-singapore-2026-12-22-national-stadium-adf5da",
-      "artist": "BTS",
-      "tour": "BTS WORLD TOUR 'ARIRANG' IN SINGAPORE",
-      "type": "concert",
-      "tier": "major",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "time": "19:00:00",
-      "venue": "National Stadium",
-      "city": "Singapore",
-      "country": "Singapore",
-      "region": "Singapore",
-      "lat": 1.3040126,
-      "lng": 103.8748426,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "Singapore",
-          "color": "#026cdf",
-          "url": "https://ticketmaster.sg/ticket/area/26sg_bts/3445"
-        }
-      ],
-      "source": "https://ticketmaster.sg/ticket/area/26sg_bts/3445",
-      "poster": "#026cdf",
-      "note": ""
-    },
-    {
-      "id": "enhypen-nagoya-2026-12-26-vantelin-dome-nagoya-568531",
-      "artist": "ENHYPEN",
-      "tour": "ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN",
-      "type": "concert",
-      "tier": "group",
-      "date": "2026-12-26",
-      "endDate": "2026-12-27",
-      "time": "",
-      "venue": "Vantelin Dome Nagoya",
-      "city": "Nagoya",
-      "country": "Japan",
-      "region": "Japan",
-      "lat": 35.1859,
-      "lng": 136.9476,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "lawson",
-          "name": "Lawson/Pia",
-          "region": "Japan",
-          "color": "#0068b7",
-          "url": "https://l-tike.com/enhypen/"
-        }
-      ],
-      "source": "https://kpopofficial.com/event/enhypen-concert-nagoya-2026/",
-      "poster": "#ff3d9a",
-      "note": ""
-    },
-    {
-      "id": "k-pop-superstars-nashville-2026-12-27-the-truth-c635a9",
-      "artist": "K-POP Superstars",
-      "tour": "K-POP Superstars",
-      "type": "concert",
-      "tier": "rising",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "time": "19:00:00",
-      "venue": "The Truth",
-      "city": "Nashville",
-      "country": "USA",
-      "region": "USA",
-      "lat": 36.14397875,
-      "lng": -86.77037483,
-      "status": "on_sale",
-      "platforms": [
-        {
-          "key": "ticketmaster",
-          "name": "Ticketmaster",
-          "region": "USA",
-          "color": "#026cdf",
-          "url": "https://www.ticketmaster.com/kpop-superstars-nashville-tennessee-12-27-2026/event/1B0064DE91216605"
-        }
-      ],
-      "source": "https://www.ticketmaster.com/kpop-superstars-nashville-tennessee-12-27-2026/event/1B0064DE91216605",
-      "poster": "#026cdf",
-      "note": ""
-    },
     {
       "id": "qwer-singapore-2027-01-08-the-theatre-at-mediacorp-847594",
       "artist": "QWER",
@@ -961,6 +845,35 @@
         }
       ],
       "source": "https://www.ticketmaster.com.au/bts-world-tour-arirang-in-sydney-sydney-olympic-park-21-02-2027/event/250064B688A13871",
+      "poster": "#026cdf",
+      "note": ""
+    },
+    {
+      "id": "k-pop-superstars-raleigh-2027-02-28-martin-marietta-center-for-the-performing-ar",
+      "artist": "K-POP Superstars",
+      "tour": "K-POP Superstars",
+      "type": "concert",
+      "tier": "rising",
+      "date": "2027-02-28",
+      "endDate": "2027-02-28",
+      "time": "17:30:00",
+      "venue": "Martin Marietta Center for the Performing Arts",
+      "city": "Raleigh",
+      "country": "USA",
+      "region": "USA",
+      "lat": 35.77152412,
+      "lng": -78.63997112,
+      "status": "on_sale",
+      "platforms": [
+        {
+          "key": "ticketmaster",
+          "name": "Ticketmaster",
+          "region": "USA",
+          "color": "#026cdf",
+          "url": "https://www.ticketmaster.com/kpop-superstars-raleigh-north-carolina-02-28-2027/event/2D006592A366926F"
+        }
+      ],
+      "source": "https://www.ticketmaster.com/kpop-superstars-raleigh-north-carolina-02-28-2027/event/2D006592A366926F",
       "poster": "#026cdf",
       "note": ""
     },
